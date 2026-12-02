@@ -26,6 +26,7 @@ Desenvolvedor full-stack e estudante de Análise e Desenvolvimento de Sistemas n
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [**Rodoviária API**](https://github.com/Rian-mestre/rodoviaria-api) | API de gestão de rodoviária: venda de passagens com controle de lotação, viagens com motorista, autenticação JWT, Swagger e testes automatizados | Kotlin · Spring Boot · PostgreSQL |
+| [**Som by Rian**](https://github.com/Rian-mestre/som-by-rian) ([site](https://rian-mestre.github.io/som-by-rian/)) | Calculadora de caixas acústicas seladas e dutadas, com curva de resposta, duto e lista de cortes do MDF, e as folhas dos meus projetos de som DIY | React · TypeScript · Vite |
 | [**EstacioneAq**](https://github.com/Rian-mestre/Estacione-AQ) | App de reserva de vagas de estacionamento com dois perfis: motorista, que reserva, e dono do estacionamento, que gerencia as vagas | React Native · Expo |
 | [**Unicopa**](https://github.com/Rian-mestre/unicopa) | Calendário dos 104 jogos da Copa do Mundo 2026, com favoritos e palpites de placar | React Native · Expo · Supabase |
 | [**Studaki**](https://github.com/Rian-mestre/Studaki) | Salas de chat em tempo real por curso universitário, com login | Next.js · TypeScript · Firebase |
